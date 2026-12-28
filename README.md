@@ -252,9 +252,10 @@ disable-model-invocation: true
 - 清理 `SKILL.md` 与 `references/` 中残留 emoji，与零表情规则对齐
 - 补 MIT LICENSE；README 增加 DSH 5 级与 WorkBuddy 2 级安装路径、自检清单、OpenClaw 迁移步骤
 
-### v1.0.0 — 上游初版（OpenClaw）
+### v1.0.0 — 上游初版（OpenClaw，对应 GitHub main `25a1d70`）
 - 原始黄毛 skill：极简回复规则（Rule 1-5）、废物测试四式、三种回复范式、场景一句话表、实战翻车教训
 - 面向 OpenClaw，通过聊天口令切换常驻模式；安装依赖 `~/.openclaw/workspace/skills/` 与 Gateway 重启
+- 即 GitHub 仓库原有内容（提交 `860d247` 初版、`923baa5` README、`25a1d70` Rule 5 与翻车教训）；本记录的 v2.x 均在其之上迭代，未在 GitHub 上发布过更早版本
 
 ---
 

@@ -1,5 +1,7 @@
 # Game 推荐书目
 
+> 说明：Alpha / Beta 是流行心态模型，不是生物学定论；读书取其可验证的心态与行为方法，不迷信标签。
+
 ## 经典必读
 
 ### 《The Game: Penetrating the Secret Society of Pickup Artists》
@@ -39,6 +41,16 @@
 - **作者**：Dale Carnegie
 - **地位**：一切社交技巧的源头
 - **适合**：社交基础薄弱的人，先看这本再看Game
+
+### 《When I Say No, I Feel Guilty》
+- **作者**：Manuel J. Smith
+- **核心**：系统训练"坚定表达"（assertiveness）：如何拒绝、如何表达不满、如何不内疚地守住边界
+- **适合**：老好人、不敢说不、拒绝后反复自责的人
+
+### 《The Subtle Art of Not Giving a F*ck》
+- **作者**：Mark Manson
+- **核心**：价值观排序、课题分离、为选择负责——把注意力放在真正值得的事上
+- **适合**：容易内耗、被外界评价牵着走的人
 
 ## 中文书推荐
 
